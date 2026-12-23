@@ -424,3 +424,7 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Wense generated artwork, packaging tools, test output and release files
+/build/
+/dist/
